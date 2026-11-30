@@ -13,7 +13,7 @@
                 }
             
   
-               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                  if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                         $gotPartnerEventReg = 1;
                  }
@@ -234,7 +234,7 @@
                           $gotEventReg = 1;
                      }
                 }
-               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                 if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                          $gotPartnerEventReg = 1;
                 } 
@@ -364,7 +364,7 @@
                               
                      }
                 }
-             if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+             if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                 if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                          $gotPartnerEventReg = 1;
                 } 

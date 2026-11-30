@@ -28,7 +28,7 @@
                 echo '<input type="hidden" name="lastname1" value='.$_SESSION['userlastname'].'>';
                 echo '<input type="hidden" name="email1" value='.$_SESSION['useremail'].'>';
                 }
-                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                    echo '<input type="hidden" name="firstname2" value='.$_SESSION['partnerfirstname'].'>';
                    echo '<input type="hidden" name="lastname2" value='.$_SESSION['partnerlastname'].'>';
                    echo '<input type="hidden" name="email2" value='.$_SESSION['partneremail'].'>';
@@ -104,7 +104,7 @@
                 //  }  // end not goteventreg
 
                 // 
-                if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                     if (!$gotPartnerEventReg) {
                       echo '<div class="form-grid-div">';
                       echo '<div class="form-grid">';

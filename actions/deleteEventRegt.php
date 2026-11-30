@@ -126,7 +126,7 @@ if (isset($_POST['submitRemoveRegs'])) {
    }
   
 
-       if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+       if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
             if (isset($_POST["$remID2"])) {
               $toCC3 = $_SESSION['partneremail'];
               $emailBody .= "<br>PARTNER NAME: ".$_SESSION['partnerfirstname']." ".$_SESSION['partnerlastname']."<br>    EMAIL:  ".$_SESSION['partneremail']."<br>";

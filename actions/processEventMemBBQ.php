@@ -13,7 +13,7 @@
                      }
                 }
        
-               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                $x = $partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid']);
         
                 if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
@@ -120,7 +120,7 @@
                 echo '</div>'; // form grid div
               }
        
-                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] != '0') && ($gotPartnerEventReg === 0))  {
+                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0) && ($gotPartnerEventReg === 0))  {
                     echo '<input type="hidden" name="firstname2" value='.$_SESSION['partnerfirstname'].'>';
                     echo '<input type="hidden" name="lastname2" value='.$_SESSION['partnerlastname'].'>';
                     echo '<input type="hidden" name="email2" value='.$_SESSION['partneremail'].'>';
@@ -224,7 +224,7 @@
                 }
               echo '</div>';
               
-                 if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                 if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                  
                   if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                    $remID2 = "rem".$partnerReg->id;
@@ -268,7 +268,7 @@
                 $vegID = "veg".$reg->id;
                 echo '<input type="hidden" name="regID1" value='.$reg->id.'>';
                 $gotPartnerEventReg = 0;
-             if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+             if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                 if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                     $gotPartnerEventReg = 1;
                 
@@ -378,7 +378,7 @@
                 echo '</div>'; // end of form grid div
               }
               // partner
-              if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+              if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                 if ($gotPartnerEventReg !== 0) {
 
                  echo '<input type="hidden" name="regID2" value='.$partnerReg->id.'>';

@@ -394,7 +394,7 @@ if (!isset($_POST['submitEventReg'])) {
                     $eventReg->message = $message;
                     $eventReg->registeredby = $_SESSION['username'];
                     $eventReg->paid = 0;
-                    if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                    if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                        $eventReg->dwop = 0;
                     } else {
                         $eventReg->dwop = 1;

@@ -106,7 +106,7 @@ foreach ($upcomingEvents as $event) {
                      }
                 }
               
-               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+               if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                  if ($partnerReg->read_ByEventIdUser($event['id'],$_SESSION['partnerid'])) {
                       $gotPartnerEventReg = 1;
                  }
@@ -195,7 +195,7 @@ foreach ($upcomingEvents as $event) {
                 echo '</div>'; // form grid div
               }
       
-                 if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                 if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                 if (!$gotPartnerEventReg) {
                     echo '<input type="hidden" name="firstname2" value='.$_SESSION['partnerfirstname'].'>';
                     echo '<input type="hidden" name="lastname2" value='.$_SESSION['partnerlastname'].'>';

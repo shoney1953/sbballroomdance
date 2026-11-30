@@ -44,8 +44,17 @@ foreach ($upcomingClasses as $class) {
 
     $delChk = "del".$class['id'];
     $regChk = "reg".$class['id'];
+    // var_dump($class['id']);
+    // var_dump($_POST['classId']);
+    $classv = gettype($class['id']);
+    $postv = gettype($_POST['classId']);
 
-    if ($class['id'] === $_POST['classId']) {
+    if ($classv === 'string') {
+        $testclass = (int)($class['id']);
+    } else {
+         $testclass = $class['id'];
+    }
+    if ($testclass === (int)$_POST['classId']) {
       
              $gotClassReg = 0;
               $gotPartnerClassReg = 0;
@@ -55,7 +64,7 @@ foreach ($upcomingClasses as $class) {
                         
                     }
                     
-                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== '0')) {
+                  if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] > 0)) {
                     if ($partnerReg->read_ByClassIdUser($class['id'],$_SESSION['partnerid'])) {
                           $gotPartnerClassReg = 1;
                     }
@@ -106,7 +115,7 @@ foreach ($upcomingClasses as $class) {
                 echo '</div>'; // form grid div
               }
     
-              if (isset($_SESSION['partnerid']) && ($_SESSION['partnerid'] !== '0' )) {
+              if (isset($_SESSION['partnerid']) && ($_SESSION['partnerid'] > 0 )) {
   
                 if (!$gotPartnerClassReg) {
                     echo '<input type="hidden" name="firstname2" value='.$_SESSION['partnerfirstname'].'>';
