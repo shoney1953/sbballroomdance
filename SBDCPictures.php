@@ -115,7 +115,7 @@ $sess = session_start();
        <li class="li-none"><em><a href="https://sheilahoney.smugmug.com/SBDC-2023-Photos">2023 Combined Photos</a></em></li>
        <li class="li-none"><a href="https://sheilahoney.smugmug.com/2023-01-20-Dine-Dance">January Dine and Dance 01 2023</a></li>
        <li class="li-none"><a href="https://sheilahoney.smugmug.com/2023-02-15-Sweetheart-Dance/">February Sweetheart Dance 02 15 2023</a></li> 
-       <li class="li-none"><a href="https://sheilahoney.smugmug.com/04-20-2023-Dinner-Dance/">Dinner Dance 04 20 2023</a></li>
+       <li class="li-none"><a href="https://sheilahoney.smugmug.com/04-20-2023-Dinner-Dance/">Holiday Gala 04 20 2023</a></li>
        <li class="li-none"><a href="https://sheilahoney.smugmug.com/SBDC-June-Dance-Party-6-16-2023/">June Dance Party 06 16 2023</a></li>
        <li class="li-none"><a href="https://sheilahoney.smugmug.com/07-14-2023-SBDC-Dance-Party/">July Dance Party 07 14 2023</a></li>
        <li class="li-none"><a href="https://sheilahoney.smugmug.com/SBDC-August-Dance-Party/">August Dance Party 08 11 2023</a></li>
@@ -131,10 +131,10 @@ $sess = session_start();
        <h4>2022</h4>
        <ul>
            <li class="li-none"><em><a href="https://sheilahoney.smugmug.com/SBDC-2022-Photos">2022 Combined Photos</a></em></li>
-           <li class="li-none"><a href="https://sheilahoney.smugmug.com/03-22-2022-March-Dinner-Dance">March Dinner Dance 03 22 2022</a></li> 
-           <li class="li-none"><a href="https://sheilahoney.smugmug.com/04-29-2022-SBDC-dinner-dance">April Dinner Dance 04 29 2022</a></li>
+           <li class="li-none"><a href="https://sheilahoney.smugmug.com/03-22-2022-March-Dinner-Dance">March Holiday Gala 03 22 2022</a></li> 
+           <li class="li-none"><a href="https://sheilahoney.smugmug.com/04-29-2022-SBDC-dinner-dance">April Holiday Gala 04 29 2022</a></li>
            <li class="li-none"><a href="https://sheilahoney.smugmug.com/2022-09-02-Dine-and-Dance/">Dine and Dance 09 02 2022</a></li>
-           <li class="li-none"><a  href="https://sheilahoney.smugmug.com/Nov-3-2022-SBDC-dinner-dance-with-Chuck-Moses">November Dinner Dance 11 03 2022</a></li>
+           <li class="li-none"><a  href="https://sheilahoney.smugmug.com/Nov-3-2022-SBDC-dinner-dance-with-Chuck-Moses">November Holiday Gala 11 03 2022</a></li>
 
        
         </ul>

@@ -221,7 +221,7 @@ if ($prowCount > 0) {
                   $comparedateTS = strtotime($compareDate);
                   $eventRegEnd = strtotime($event->eventregend);
            
-                  if (( ($event->eventtype === 'Dinner Dance') &&  ($comparedateTS <= $eventCutOff) ) ||
+                  if (( ($event->eventtype === 'Holiday Gala') &&  ($comparedateTS <= $eventCutOff) ) ||
                        (($event->eventtype === 'Dance Party')  &&  ($reg['ddattenddinner'] === '1') && ($comparedateTS <= $eventCutOff) ) ||
                        (($event->eventtype === 'Dance Party')  &&  ($reg['ddattenddinner'] !== '1') && ($comparedateTS <= $eventRegEnd ) )) {
     
@@ -481,8 +481,8 @@ if ($prowCount > 0) {
             $eventCutOff = strtotime($reg['eventdate'].'-7 days');
             $comparedateTS = strtotime($compareDate);
             if ($comparedateTS <= $eventCutOff) {
-            if (($reg['eventtype'] == 'Dance Party') || ($reg['eventtype'] == 'Dinner Dance') ) {
-                if (($reg['eventtype'] == 'Dinner Dance') ||
+            if (($reg['eventtype'] == 'Dance Party') || ($reg['eventtype'] == 'Holiday Gala') ) {
+                if (($reg['eventtype'] == 'Holiday Gala') ||
                   (($reg['eventtype'] == 'Dance Party') && !$reg['paid']) ||
                   (($reg['eventtype'] == 'Dance Party') && $reg['paid'] && $reg['ddattenddinner'])) {
 
@@ -528,7 +528,7 @@ if ($prowCount > 0) {
                  }  // dance party attend dinner  
            
 
-            if ($reg['eventtype'] === 'Dinner Dance' || $reg['eventtype'] === 'Dance Party')  {
+            if ($reg['eventtype'] === 'Holiday Gala' || $reg['eventtype'] === 'Dance Party')  {
 
                 foreach ($mealChoices as $meal_item) {
                 
@@ -619,8 +619,8 @@ if ($prowCount > 0) {
             $comparedateTS = strtotime($compareDate);
 
             if ($comparedateTS <= $eventCutOff) {
-            if (($reg['eventtype'] == 'Dance Party') || ($reg['eventtype'] == 'Dinner Dance') ) {
-                if (($reg['eventtype'] == 'Dinner Dance') ||
+            if (($reg['eventtype'] == 'Dance Party') || ($reg['eventtype'] == 'Holiday Gala') ) {
+                if (($reg['eventtype'] == 'Holiday Gala') ||
                   (($reg['eventtype'] == 'Dance Party') && !$reg['paid']) ||
                   (($reg['eventtype'] == 'Dance Party') && $reg['paid'] && $reg['ddattenddinner'])) {
 
@@ -660,7 +660,7 @@ if ($prowCount > 0) {
                
                  }  // dance party attend dinner  
            
-            if ($reg['eventtype'] === 'Dinner Dance' || $reg['eventtype'] === 'Dance Party')  {
+            if ($reg['eventtype'] === 'Holiday Gala' || $reg['eventtype'] === 'Dance Party')  {
            
                 foreach ($mealChoices as $meal_item) {
                 $mcID = "mc".$meal_item['id'].$reg['id'];
@@ -686,8 +686,8 @@ if ($prowCount > 0) {
                  echo '</div>'; // ebd form grid 1
                  echo '</td>';
             
-                } // dance party dinner dance
-            }  // dinner dance dance party
+                } // dance party Holiday Gala
+            }  // Holiday Gala dance party
             } // for each peventreg
            }
         }   // $peventRegs

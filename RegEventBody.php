@@ -139,7 +139,7 @@
             echo '<h4 class="form-title"><em>
               To Register -- Please select One or More of the Events Listed along with associated information. <br>Then click on the Submit Registration(s) Button.</em></h4><br>
 
-              <p>Please note if the event is a Dinner Dance or a Dance Party, there will be a form (click on PRINT) to select meal choices and determine the cost. 
+              <p>Please note if the event is a Holiday Gala or a Dance Party, there will be a form (click on PRINT) to select meal choices and determine the cost. 
               This should be printed and sent to the treasurer along with payment.
               Their address will appear on the form. If no form exists yet for the event, you will receive an email with the form when it becomes available.
               As of 2025, for Dance Parties, there will be a minimum charge of $5 per member or $10 per visitor to attend the dance portion only. Please submit this with the form prior to the date registration ends.
@@ -173,7 +173,7 @@
 
                echo "<input type='hidden' name='".$evTypeID."' value='".$event['eventtype']."'>";
                 echo "<input type='hidden' name='".$eventID."' value='".$event['id']."'>";
-               if ($event['eventtype'] === 'Dinner Dance') {   
+               if ($event['eventtype'] === 'Holiday Gala') {   
                echo "<input type='checkbox' id='".$chkboxID."' name='".$chkboxID."' onclick='displayMeals2(".$event['id'].")'>";
                   }
               else {
@@ -222,7 +222,7 @@
                echo '</div>';
 
                echo '<div class="form-item">';
-               if ($event['eventtype'] === 'Dinner Dance') {   
+               if ($event['eventtype'] === 'Holiday Gala') {   
                  echo '<h4 class="form-item-title">Event Minimum Cost</h4>';
                } else if ($event['eventtype'] === 'Dance Party') {
                  echo '<h4 class="form-item-title">Event Dance Only Cost</h4>';
@@ -271,7 +271,7 @@
                 } 
 
              
-            if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Dinner Dance')) {
+            if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Holiday Gala')) {
               $mealChoices = [];
               $mChoice->eventid = $event['id'];
               $result = $mChoice->read_ByEventId($event['id']);
@@ -302,7 +302,7 @@
           
                       $mcfcD = 'mcfcD'.$event['id'];
                       $mcfcP = 'mcfcP'.$event['id'];
-                      if ($event['eventtype'] === 'Dinner Dance') {
+                      if ($event['eventtype'] === 'Holiday Gala') {
                          echo "<div id='".$mcfcD."' class='form-container hidden'>";   
                       } else {
                          echo "<div id='".$mcfcP."' class='form-container hidden'>"; 
@@ -350,7 +350,7 @@
                     if ((isset($_SESSION['partnerid'])) && ($_SESSION['partnerid'] !== 0)) {               
                             $pcfcd = 'pcfcD'.$event['id'];
                             $pcfcp = 'pcfcP'.$event['id'];
-                            if ($event['eventtype'] === 'Dinner Dance') {
+                            if ($event['eventtype'] === 'Holiday Gala') {
                                 echo "<div  id='".$pcfcd."'  class='form-container hidden'>"; 
                             } else {
                                 echo "<div  id='".$pcfcp."'  class='form-container hidden'>"; 

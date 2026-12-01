@@ -207,7 +207,7 @@ if ($rowCount > 0) {
                    $pdf->Cell(60,8,"Dietary Restriction",1,1,"L");
             }
 
-            if ($reg['eventtype'] === 'Dinner Dance')
+            if ($reg['eventtype'] === 'Holiday Gala')
             {
       
                 $pdf->Cell(14,8,"PAID",1,0,"L");
@@ -272,7 +272,7 @@ if ($rowCount > 0) {
            }
      
 
-           if ($reg['eventtype'] === 'Dinner Dance') {
+           if ($reg['eventtype'] === 'Holiday Gala') {
 
             $pdf->Cell(14,8,"PAID",1,0,"L");
             $pdf->Cell(60,8,"MEAL",1,0,"L");
@@ -287,7 +287,7 @@ if ($rowCount > 0) {
             $pdf->SetFont('Arial', 'B', 14);
             $pdf->Ln(2);
             $pdf->Cell(0, 5, "Total Registrations for this Event:  ".$regCount, 0, 1); 
-            if ($reg['eventtype'] === 'Dinner Dance') {
+            if ($reg['eventtype'] === 'Holiday Gala') {
              $pdf->Cell(0, 5, "Total Paid for this Event:           ".$paidNum, 0, 1);  
             }
             if ($reg['eventtype'] === 'Dance Party') {
@@ -332,7 +332,7 @@ if ($rowCount > 0) {
                 $pdf->Cell(60,8,"MEAL",1,0,"L");
                 $pdf->Cell(60,8,"DIETARY RESTRICTION",1,1,"L");
                }
-            if ($reg['eventtype'] === 'Dinner Dance') {
+            if ($reg['eventtype'] === 'Holiday Gala') {
     
                 $pdf->Cell(14,8,"PAID",1,0,"L");
                 $pdf->Cell(60,8,"MEAL",1,0,"L");
@@ -344,7 +344,7 @@ if ($rowCount > 0) {
 
       
         if ($reg['paid'] == true) {
-            if (($reg['eventtype'] === 'Dinner Dance') ||
+            if (($reg['eventtype'] === 'Holiday Gala') ||
                 ($reg['eventtype'] === 'Dance Party'))
             {
                 $paidNum++;   
@@ -510,7 +510,7 @@ if ($rowCount > 0) {
         } 
         $user->id = $reg['userid'];
         $user->read_single();
-        if ($reg['eventtype'] === 'Dinner Dance') 
+        if ($reg['eventtype'] === 'Holiday Gala') 
             {
                 if ($reg['dwop'] === '0') {
                     $pdf->Cell(12,8,"NO",1,0,"L"); 
@@ -552,7 +552,7 @@ if ($rowCount > 0) {
             $pdf->Cell(22,8,"NO ",1,0,"L");
         } 
     }
-     if (($reg['eventtype'] === 'Dinner Dance') || ($reg['eventtype'] === 'Dance Party') ) {
+     if (($reg['eventtype'] === 'Holiday Gala') || ($reg['eventtype'] === 'Dance Party') ) {
         if (($reg['mealchoice'] != NULL) && ($reg['mealchoice'] > 0)) {
 
                 $pdf->Cell(60,8,$reg['mealname'],1,0,"L");
@@ -583,7 +583,7 @@ if ($rowCount > 0) {
     $pdf->Cell(100,8, "Registrations for this Event:  ", 1, 0,"L");
   
     $pdf->Cell(20,8, $regCount, 1, 1,"L");
-    if ($event->eventtype === 'Dinner Dance') {
+    if ($event->eventtype === 'Holiday Gala') {
     $pdf->Cell(100,8, "Paid for this Event:           ", 1, 0,"L");
     $pdf->Cell(20, 8, $paidNum, 1, 1,"L"); 
      $pdf->Cell(100,8, "Paid Online:           ", 1, 0,"L");
@@ -621,7 +621,7 @@ if ($rowCount > 0) {
             $pdf->Cell(100, 8, "Number Hamburger buns:  ".$numHBbuns, 1, 1);
             $pdf->Cell(100, 8, "Number Vegetarians:  ".$numveg, 1, 1);
      }
-     if (($event->eventtype === 'Dance Party') || ($event->eventtype === 'Dinner Dance') ) { 
+     if (($event->eventtype === 'Dance Party') || ($event->eventtype === 'Holiday Gala') ) { 
          $pdf->Ln(2);
              $pdf->Cell(150, 8, "Number of Meals Selected:  ", 1, 1);
         foreach ($mealChoices as $meal) {

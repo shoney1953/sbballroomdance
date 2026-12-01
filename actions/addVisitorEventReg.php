@@ -164,7 +164,7 @@ if (isset($_POST['submitAddVisitorReg'])) {
             echo '</tr>';
       
        
-             if (($event->eventtype === 'Dinner Dance') || ($event->eventtype === 'Dance Party') || ($event->eventtype === 'BBQ Picnic')) {
+             if (($event->eventtype === 'Holiday Gala') || ($event->eventtype === 'Dance Party') || ($event->eventtype === 'BBQ Picnic')) {
 
               $result = $mChoices->read_ByEventId($event->id);
 

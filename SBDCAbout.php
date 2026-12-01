@@ -33,7 +33,7 @@ require_once 'includes/siteemails.php';
         <p> We don't just do Ballroom dance - at our dances/practices, we play 
             music for Ballroom Dance, Western and Western Partner Dance, Line Dance, and Latin Dances.</p>
        <br><strong> <p> We will help you get started if you've never stepped foot on the dance floor. We now are featuring Novice classes twice 
-            a month, with a Novice Review Session once a month to help you feel more comfortable about joining dinner dances and other events.
+            a month, with a Novice Review Session once a month to help you feel more comfortable about joining dance parties or holiday galas and other events.
             The Novice classes and the Novice Review Sessions are on Wednesdays in the Mariposa room in the same time slots as our open practice. 
             Check the <a style="font-weight: bold"
         href="https://calendar.google.com/calendar/embed?src=sbbdcschedule%40gmail.com&ctz=America%2FPhoenix" target="_blank">
@@ -43,7 +43,7 @@ require_once 'includes/siteemails.php';
             more information.</p></strong>
 
         <br><p>Our members can go to any class we provide free. Prospective members may attend one class free to see if they like it. </p>
-        <p>Our members also receive reduced rates for our dinner dances, but you may attend as a guest
+        <p>Our members also receive reduced rates for our dance parties and holiday galas, but you may attend as a guest
             if you'd like to get a feel for the club before committing. </p><br>
         <p>We also have several times during the week
             available for practice - some with D.J.s, sometimes you can bring your favorite music. These

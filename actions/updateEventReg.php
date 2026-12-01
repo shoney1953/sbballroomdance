@@ -246,7 +246,7 @@ $replyTopic = "SBDC Event Registration Update ";
 }
  $event->id = $eventReg->eventid;
 $event->read_single();
-if (($event->eventtype === 'Dinner Dance') || ($event->eventtype === 'Dance Party')) {
+if (($event->eventtype === 'Holiday Gala') || ($event->eventtype === 'Dance Party')) {
 
 
 $emailSubject = 'An Event Registration has been modified for '.$event->eventname.'!';

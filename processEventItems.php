@@ -260,10 +260,10 @@ if ($uploadMusic) {
         } else {
           echo "<option value = 'Dine and Dance'>Dine and Dance</option>";
           }
-        if ($event['eventtype'] == 'Dinner Dance') {
-          echo "<option value = 'Dinner Dance' selected>Dinner Dance </option>";
+        if ($event['eventtype'] == 'Holiday Gala') {
+          echo "<option value = 'Holiday Gala' selected>Holiday Gala </option>";
         } else {
-          echo "<option value = 'Dinner Dance'>Dinner Dance</option>";
+          echo "<option value = 'Holiday Gala'>Holiday Gala</option>";
         }
         if ($event['eventtype'] == 'TGIF') {
           echo "<option value = 'TGIF' selected>TGIF </option>";
@@ -538,10 +538,10 @@ echo '</form>';
             } else {
               echo "<option value = 'Dine and Dance'>Dine and Dance</option>";
               }
-            if ($event['eventtype'] == 'Dinner Dance') {
-              echo "<option value = 'Dinner Dance' selected>Dinner Dance </option>";
+            if ($event['eventtype'] == 'Holiday Gala') {
+              echo "<option value = 'Holiday Gala' selected>Holiday Gala </option>";
             } else {
-              echo "<option value = 'Dinner Dance'>Dinner Dance</option>";
+              echo "<option value = 'Holiday Gala'>Holiday Gala</option>";
             }
             if ($event['eventtype'] == 'TGIF') {
               echo "<option value = 'TGIF' selected>TGIF </option>";

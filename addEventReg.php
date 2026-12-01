@@ -64,7 +64,7 @@ if ($addReg) {
         echo '<th>Cornhole?</th>';
         echo '<th>Softball?</th>';
     }
-    if ($event['eventtype'] === 'Dinner Dance'){
+    if ($event['eventtype'] === 'Holiday Gala'){
   
         echo '<th>Paid?</th>';
     }
@@ -85,7 +85,7 @@ if ($addReg) {
         $sb = "sb".$usr['id'];
 
         echo '<tr>';
-         if ($event['eventtype'] === 'Dinner Dance'){
+         if ($event['eventtype'] === 'Holiday Gala'){
            echo "<td><input  title='Select to Add Registrations' type='checkbox' id='".$usrID."'  name='".$usrID."' onclick='displayMeals1(".$usr['id'].")' ></td>";
          } else {
            echo "<td><input  title='Select to Add Registrations' type='checkbox'  name='".$usrID."'></td>";
@@ -97,7 +97,7 @@ if ($addReg) {
             
            
         }
-        if ($event['eventtype'] === 'Dinner Dance'){
+        if ($event['eventtype'] === 'Holiday Gala'){
             echo "<td><input title='Select to indicate Registrant has Paid' type='checkbox' name='".$pdDinn."'></td>";
         }
         if ($event['eventtype'] === 'BBQ Picnic')  {
@@ -154,7 +154,7 @@ if ($addReg) {
             }
 
        
-             if (($event['eventtype'] === 'Dinner Dance') || ($event['eventtype'] === 'Dance Party') ) {
+             if (($event['eventtype'] === 'Holiday Gala') || ($event['eventtype'] === 'Dance Party') ) {
               $mealChoices = [];
          
               $result = $mChoices->read_ByEventId($event['id']);
@@ -255,7 +255,7 @@ if ($addReg) {
             }
         
         }
-        if ($event['eventtype'] === 'Dinner Dance') {
+        if ($event['eventtype'] === 'Holiday Gala') {
 
             echo '<th>Paid?</th>';
         }
@@ -311,7 +311,7 @@ if ($addReg) {
             }
             
         }
-        if ($event['eventtype'] === 'Dinner Dance'){
+        if ($event['eventtype'] === 'Holiday Gala'){
             echo "<td><input title='Select to indicate Registrant has paid' type='checkbox' name='pddinn1'></td>";
         }
         if ($event['eventtype'] === 'BBQ Picnic') {
@@ -361,7 +361,7 @@ if ($addReg) {
         echo '</tr>';
  
        
-             if (($event['eventtype'] === 'Dinner Dance') || ($event['eventtype'] === 'Dance Party') ) {
+             if (($event['eventtype'] === 'Holiday Gala') || ($event['eventtype'] === 'Dance Party') ) {
               $mealChoices = [];
          
               $result = $mChoices->read_ByEventId($event['id']);
@@ -448,7 +448,7 @@ if ($addReg) {
             }
             
         }
-        if ($event['eventtype'] === 'Dinner Dance'){
+        if ($event['eventtype'] === 'Holiday Gala'){
             echo "<td><input title='Select to indicate Registrant has paid' type='checkbox' name='pddinn2'></td>";
         }
         if ($event['eventtype'] === 'BBQ Picnic') {

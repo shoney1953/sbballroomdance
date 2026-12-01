@@ -95,7 +95,7 @@ echo '<div class="container-section ">';
                         echo '<th>Last Name    </th>';
                         echo '<th>Email</th>';
                 
-                        if ($event['eventtype'] === 'Dinner Dance') {
+                        if ($event['eventtype'] === 'Holiday Gala') {
                            echo '<th>Paid</th>';
                         }
                         if ($event['eventtype'] === 'Dance Party') {
@@ -125,7 +125,7 @@ echo '<div class="container-section ">';
                             echo "<td>".$eventRegistration['firstname']."</td>";
                             echo "<td>".$eventRegistration['lastname']."</td>";
                             echo "<td>".$eventRegistration['email']."</td>"; 
-                            if ($event['eventtype'] === 'Dinner Dance') {
+                            if ($event['eventtype'] === 'Holiday Gala') {
                             if ($eventRegistration['paid'] == true ) {
                                 echo "<td>&#10004;</td>"; 
                               } else {

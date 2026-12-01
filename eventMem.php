@@ -235,7 +235,7 @@ echo '<div class="container-section ">';
                             echo '<th title="click to sort" onclick="submitSB()">Play<br>Softball?</th>';
 
                         }
-                        if ($event['eventtype'] === 'Dinner Dance') {
+                        if ($event['eventtype'] === 'Holiday Gala') {
 
                             if ($event['eventcost'] > 0) {
                                   echo '<input type="hidden" id="paid" name="paid" value="0">';
@@ -313,7 +313,7 @@ echo '<div class="container-section ">';
                                
                                 
                             }
-                            if ($event['eventtype'] === 'Dinner Dance') {
+                            if ($event['eventtype'] === 'Holiday Gala') {
                                 if ($event['eventcost'] > 0) {
                               
                                     if ($eventRegistration['paid'] == true ) {

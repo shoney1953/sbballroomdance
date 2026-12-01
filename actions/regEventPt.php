@@ -223,7 +223,7 @@ if (isset($_POST['addguests'])) {
                 $guest1EventReg->dietaryrestriction = $dietaryRestrictionG1;
      }
      
-   if ($eventInst->eventtype === 'Dinner Dance') {
+   if ($eventInst->eventtype === 'Holiday Gala') {
     $potentialRegG1['ddattenddinner'] = '1';
   } else {
     if (isset($_POST['guest1dinner'])) {
@@ -268,7 +268,7 @@ if (isset($_POST['addguests'])) {
                 $potentialRegG2['dietaryrestriction'] = $dietaryRestrictionG2;
                 $guest2EventReg->dietaryrestriction = $dietaryRestrictionG2;
               }
-  if ($eventInst->eventtype === 'Dinner Dance') {
+  if ($eventInst->eventtype === 'Holiday Gala') {
     $potentialRegG2['ddattenddinner'] = '1';
   } else {
     if (isset($_POST['guest2dinner'])) {
@@ -308,7 +308,7 @@ if (isset($_POST['addguests'])) {
                 $dietaryRestriction2 = $_POST['dietaryr2'];
                 $potentialReg2['dietaryrestriction'] = $dietaryRestriction2;
               }
-              if ($eventInst->eventtype === 'Dinner Dance') {
+              if ($eventInst->eventtype === 'Holiday Gala') {
                 $potentialReg1['ddattenddinner'] = '1';
                  if (isset($_POST['mem2Chk'])) {
                   $potentialReg2['ddattenddinner'] = '1';
@@ -478,7 +478,7 @@ if (isset($_POST['addguests'])) {
 
                            } //guest1 dinner
                       }  // dance party
-                      if ($eventInst->eventtype === 'Dinner Dance') {
+                      if ($eventInst->eventtype === 'Holiday Gala') {
              
                            $guest1Chk = 'g1meal'.$choice['id'];
              
@@ -525,7 +525,7 @@ if (isset($_POST['addguests'])) {
                                } 
 
                         
-                      }  // dinner dance
+                      }  // Holiday Gala
 
                       } // foreach choice
                     
@@ -660,7 +660,7 @@ if (isset($_POST['addguests'])) {
                         $emailBody .= "Please submit your fee prior to the dance as indicated on the form.<br>";  
 
                     break;
-                    case "Dinner Dance":
+                    case "Holiday Gala":
 
                    
                             if (isset($_POST['mem1Chk'])) {
@@ -1159,7 +1159,7 @@ if (isset($_POST['addguests'])) {
 
   
 
-        if ($eventInst->eventtype === 'Dinner Dance') {
+        if ($eventInst->eventtype === 'Holiday Gala') {
          if (isset($_POST['mem1Chk'])) {
 
             if ($_POST['visitor'] === '1') {
@@ -1196,7 +1196,7 @@ if (isset($_POST['addguests'])) {
           $potentialRegG1 = [];
           $potentialRegG2 = [];
         }//end add guests
-        } //end dinner dance
+        } //end Holiday Gala
        
 
         echo "<h4> You are registering for ".$eventInst->eventname." on ".$eventInst->eventdate.".</h4>";
@@ -1252,7 +1252,7 @@ if (isset($_POST['addguests'])) {
         }
           } // end dance party
 
-          if (($eventInst->eventtype === 'Dinner Dance') || ($eventInst->eventtype === 'Dance Party') ) { 
+          if (($eventInst->eventtype === 'Holiday Gala') || ($eventInst->eventtype === 'Dance Party') ) { 
         echo "<ol>";
         if ((isset($_POST['mem1Chk'])) && ($potentialReg1['ddattenddinner'] === '1')) {
          echo "<h4>You have selected the following meal(s). </h4><br>";

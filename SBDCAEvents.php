@@ -238,7 +238,7 @@ echo '<form method="POST" action="actions/processEvents.php">';
     echo '<h4 class="form-item-title">Create CSV?</h4>';
     echo "<input type='checkbox' title='Only select 1 event for Create CSV' name='".$cvChk."'>";
     echo '</div>';
-   if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Dinner Dance')) {
+   if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Holiday Gala')) {
 
     echo '<div class="form-item">';
     echo '<h4 class="form-item-title">Report Online Pay?</h4>';

@@ -168,7 +168,7 @@ if (isset($_POST['submitAddReg'])) {
                     if (isset($_POST["$pdDinn"])) {
                         $eventReg->paid = 1;
                     }
-                    if ($event->eventtype === 'Dinner Dance') {
+                    if ($event->eventtype === 'Holiday Gala') {
                         $eventReg->ddattenddinner = 1;
                     }
                     if (($event->eventtype === 'Dance Party') || 
@@ -269,7 +269,7 @@ if (isset($_POST['submitAddReg'])) {
     
                         }
                     }
-                   if (($event->eventtype === 'Dinner Dance') || ($event->eventtype === 'Dance Party') ) {
+                   if (($event->eventtype === 'Holiday Gala') || ($event->eventtype === 'Dance Party') ) {
                        
                                 $toCC3 = $treasurer;
                          

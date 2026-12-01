@@ -31,7 +31,7 @@
    
         <p>The main reason to become a member is to be able to take all the monthly classes for no charge. If you've ever taken 
           Dance classes at a studio, you should realized that having free classes is a great bargain for the minimum price of membership. 
-          Members also receive reduced prices for dinner dances and dance parties. We are a very social group, so another great reason to join is to 
+          Members also receive reduced prices for holiday galas and dance parties. We are a very social group, so another great reason to join is to 
           meet new friends!
         </p>
    
@@ -128,41 +128,7 @@
 </div>
 
 <div class="content-faq">
-<!-- <div class="dropdown">
-      <span class="faq-title">What Are Dance Events?</span>
-        <div class="dropdown-content">
-        <p>Dances are events that are simply dances with a no host bar in the MountainView Ballroom. 
-          Doors normally open at 6pm and the Dance ends at 8pm. We ask that you register by emailing countmein@sbballroomdance.com or registering on the website 
-          so we can have the ballroom staff set up the right number of tables.
-        </p>
-        
-        </div> 
-      </div>  -->
-<!-- <div class="dropdown">
-      <span class="faq-title">What Are Dinner Dance Events?</span>
-        <div class="dropdown-content">
-        <p>Dinner Dances are events that provide a plated dinner in the MountainView Ballroom followed by a dance. There is a no host bar available as well. 
-          Doors normally open at 5pm followed by the meal at 5:30pm. Unlike Dine and Dance, attending the dance portion alone is not allowed unless you've paid for the dinner. 
-        </p>
-        <p>
-          There will be a form with a selection of meals and prices prior to the dance. 
-          The form with meal selections and appropriate payment must be filled in and sent to Treasurer prior to the deadline. 
-        </p>
-        </div> 
-      </div>  -->
-      <!-- <div class="dropdown">
-      <span class="faq-title">What Are Dine and Dance Events?</span>
-        <div class="dropdown-content">
-        <p>Dine and Dance events provide the option of dining with the group (normally in a private room) off the regular menu in the MountainView Grill at 4:30pm. Then a Dance is held in the MountainView
-          ballroom at 6pm. The dance features a no host bar. We ask that when you register, you let us know if you are planning to attend dinner and the dance, or just the dance so we can give correct headcount
-          numbers to the restaurant and the ballroom staff. 
-        </p>
-        <p>
-        You can register by emailing <a href="mailto:countmein@sbballroomdance.com?subject=SBDC FAQ Dine and Dance Info">
-                       countmein@sbballroomdance.com</a> or on the website.
-        </p>
-        </div>  -->
-      <!-- </div>  -->
+
       <div class="dropdown">
       <span class="faq-title">What are Dance Parties?</span>
   
@@ -204,7 +170,7 @@
         <ul>
             <li class="li-none">Vermilion Room in the HOA 1 clubhouse (Open Practice; Novice Classes & Novice Parties)
             <a href="https://goo.gl/maps/fVyiV4xrXSfR7wDK7">Click Here for Map</a></li>
-            <li class="li-none">MountainView Ballroom in the MountainView Clubhouse (Monthly Classes; Dance Parties; Dinner Dances)
+            <li class="li-none">MountainView Ballroom in the MountainView Clubhouse (Monthly Classes; Dance Parties; Holiday Galas)
             <a href="https://goo.gl/maps/GE1xE4H8uJL4RmxD8">Click Here for Map</a>
             </li>
             <li class="li-none">Mariposa Room at DesertView (Sometimes Monthly Dance Classes when the ballroom is unavailable)

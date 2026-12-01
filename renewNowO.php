@@ -83,7 +83,7 @@ date_default_timezone_set("America/Phoenix");
    <br><br><br>
    <h1>Renew Your Membership Today!</h1>
    <h3>Members enjoy the benefits of attending any of our classes at no cost!
-   They also receive reduced prices for our dinner dances!</h3>
+   They also receive reduced prices for our dance parties and holiday galas!</h3>
    <h3>We would love to have you continue with us! It's easy.</h3>
    <?php
    echo '<div class="form-container">';

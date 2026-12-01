@@ -51,7 +51,7 @@ if (isset($_POST['submitPayReg'])) {
         $productID1 = $event->eventproductid;
         $priceID1 = $event->eventmempriceid;
         $priceID2 = $event->eventmempriceid;
-        if ($event->eventtype === 'Dinner Dance') {
+        if ($event->eventtype === 'Holiday Gala') {
           $reg['ddattenddinner'] = '1';
         }
         $cost1 = $event->eventcost * 100;

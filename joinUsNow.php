@@ -91,7 +91,7 @@ date_default_timezone_set("America/Phoenix");
    <br><br><br>
    <h3><em>If you are a SaddleBrooke Resident</em><br> Join Our Club Today</h3>
    <h4>Members enjoy the benefits of attending any of our classes at no cost!
-   They also receive reduced prices for our dinner dances!</h4>
+   They also receive reduced prices for our holiday galas!</h4>
    <h4>We would love to have you join us! It's easy.</h4>
  
 

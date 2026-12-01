@@ -96,7 +96,7 @@
             echo '<div class="form-item">';
             echo '<h4 class="form-item-title">Update?</h4>';
            
-           if ($event['eventtype'] == 'Dinner Dance') {
+           if ($event['eventtype'] == 'Holiday Gala') {
                echo "<input title='Select to Update Registration' type='checkbox' id=".$updID." name='".$updID."' onclick='displayMeals3U(".$reg['id'].")'>"; 
             } else if ($event['eventtype'] === 'BBQ Picnic') {
                 echo "<input title='Select to Update Registration' type='checkbox' id=".$updID." name='".$updID."' onclick='displayMeals3U(".$reg['id'].")'>"; 
@@ -279,7 +279,7 @@
 
 
 
-            if ($event['eventtype'] === 'Dinner Dance') {
+            if ($event['eventtype'] === 'Holiday Gala') {
           
 
             
@@ -320,7 +320,7 @@
 
             
 
-            } // end if dinner dance
+            } // end if Holiday Gala
             echo '<div class="form-item">';
             echo '<h4 class="form-item-title">Paid?</h4>';
             // echo "<input type='number' title='Enter 1 to indicate Paid' name='".$paidID."'. min='0' max='1' value='".$reg['paid']."'>";

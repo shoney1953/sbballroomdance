@@ -171,7 +171,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                
                     }
             
-                if ($event['eventtype'] === 'Dinner Dance')  {
+                if ($event['eventtype'] === 'Holiday Gala')  {
                     echo "<h5 class='form-title-left'> Last Day to register:  ".$event['eventregend'].".</h5>";
                 } else {
                      echo "<h5 class='form-title-left'> Registration ends: ".$event['eventregend'].". </h5>";
@@ -226,7 +226,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                         echo '</div>'; // end of form item
                       }
                     }
-                      if ($event['eventtype'] === 'Dinner Dance') {
+                      if ($event['eventtype'] === 'Holiday Gala') {
 
                          echo '<div class="form-item">';
                         echo "<h4 class='form-item-title'>You chose meal: ".$eventReg->mealname.". </h4>";
@@ -317,7 +317,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                           echo '</div>'; // end of form item
                         }
                       }
-                     if ($event['eventtype'] === 'Dinner Dance') {
+                     if ($event['eventtype'] === 'Holiday Gala') {
 
                          echo '<div class="form-item">';
                         echo "<h4 class='form-item-title'>Your partner chose meal: ".$partnereventReg->mealname.". </h4>";
@@ -482,7 +482,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                           if ($comparedateTS <= $eventCutOff) { 
                      
                    
-                           if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Dinner Dance'))  {
+                           if (($event['eventtype'] === 'Dance Party') || ($event['eventtype'] === 'Holiday Gala'))  {
                               if ($event['eventtype'] === 'Dance Party') {
                                 if ((($gotEventReg) && ($eventReg->ddattenddinner === '1')) ||
                                    (($gotPartnerEventReg) && ($partnereventReg->ddattenddinner === '1')))
@@ -500,7 +500,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                                     echo '</div>';
                                   }
                                 }
-                                if ($event['eventtype'] === 'Dinner Dance') {
+                                if ($event['eventtype'] === 'Holiday Gala') {
                                     echo '<div class="form-item">';
                                     echo '<h4 class="form-item-title">Modify Registrations?</h4>';
                                     echo "<input type='checkbox' title='Select to Modify Registrations(s)' name='".$upChk."'>";   
@@ -582,7 +582,7 @@ $_SESSION['upcoming_events'] = $upcomingEvents;
                                 echo '</div>';
                                   $numActions++;
                               }
-                                if  ($event['eventtype'] === 'Dinner Dance')  {
+                                if  ($event['eventtype'] === 'Holiday Gala')  {
                                     if ($comparedateTS <= $eventCutOff) { 
                                 echo '<div class="form-item">'; 
                                 echo '<h4 class="form-item-title">Add Guests?</h4>';

@@ -130,9 +130,9 @@ if (isset($_GET['id'])) {
     echo "<h4 class='form-item-title'> Last Day to Register for Dance Only: <br>".$event['eventregend']."</h4>";
     echo "</div>";
 
-    } else if ($event['eventtype'] === 'Dinner Dance') {
+    } else if ($event['eventtype'] === 'Holiday Gala') {
       echo "<div class='form-item'>";
-      echo "<h4 class='form-item-title'> Last Day to Register for Dinner Dance: ".$event['eventregend']."</h4>";
+      echo "<h4 class='form-item-title'> Last Day to Register for Holiday Gala: ".$event['eventregend']."</h4>";
       echo "</div>";
     } else {
       echo "<div class='form-item'>";
@@ -162,7 +162,7 @@ if (isset($_GET['id'])) {
          echo "</div>"; // form grid
          echo "</div>"; // form container 
 
-     if (($event['eventtype'] === 'Dinner Dance') || ($event['eventtype'] === 'Dance Party')) {
+     if (($event['eventtype'] === 'Holiday Gala') || ($event['eventtype'] === 'Dance Party')) {
 
         if ($num_meals > 0) {
             echo "<div class='form-container'>"  ;

@@ -128,7 +128,7 @@ if (!isset($_POST['submitEventReg'])) {
               $potentialReg1['firstname'] = $_POST['regFirstName1'];
               $potentialReg1['lastname'] = $_POST['regLastName1'];
               $potentialReg1['email'] = $_POST['regEmail1'];
-              if ($event['eventtype'] === 'Dinner Dance') {
+              if ($event['eventtype'] === 'Holiday Gala') {
                    $potentialReg1['ddattenddinner'] = 1;
               } else {
                   if (isset($_POST["$chkboxID2"])) {
@@ -238,7 +238,7 @@ if (!isset($_POST['submitEventReg'])) {
                   }                   
                 }
 
-                if ($potentialReg1['eventtype'] === 'Dinner Dance') {
+                if ($potentialReg1['eventtype'] === 'Holiday Gala') {
                   $potentialReg2['ddattenddinner'] = 1;
                 } else {
                 if (isset($_POST["$chkboxID2"])) {
@@ -367,7 +367,7 @@ if (!isset($_POST['submitEventReg'])) {
       } // dance party
 
 
-        if ($potentialReg1['eventtype'] === 'Dinner Dance') {
+        if ($potentialReg1['eventtype'] === 'Holiday Gala') {
         if ($_POST['visitor'] === '1') {
          $danceCost = $danceCost + $potentialReg1['guestprice'];
          $cost1 = $potentialReg1['guestprice'];
@@ -384,7 +384,7 @@ if (!isset($_POST['submitEventReg'])) {
          }
        }
         
-      } // dinner dance
+      } // Holiday Gala
 
         echo "<h4> You are registering for ".$eventname." on ".$eventdate.".</h4>";
          $ftotalprice = number_format(($danceCost/100),2);
@@ -401,7 +401,7 @@ if (!isset($_POST['submitEventReg'])) {
                    }
                 echo "</ol>";
           }
-          if (($potentialReg1['eventtype'] === 'Dinner Dance') ||
+          if (($potentialReg1['eventtype'] === 'Holiday Gala') ||
           (($potentialReg1['eventtype'] === 'Dance Party') && $potentialReg1['ddattenddinner'] === 1)) { 
          echo "<h4>You have selected the following meal(s). </h4><br>";
          $dr1 = '';

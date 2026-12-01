@@ -205,11 +205,11 @@ if (isset($_POST['archiveEvent'])) {
         echo '</table><br>';
         }
         if($updateMealChoices) {
-            if ($event->eventtype === 'Dinner Dance') {
+            if ($event->eventtype === 'Holiday Gala') {
                 echo '<div class="form-left content-left">';
             
                 echo '<form method="POST" action="updateMealChoices.php">';
-                echo '<h3 class="heading-left" ><em>Update Meal Choices for Dinner Dance</em></h3><br>';
+                echo '<h3 class="heading-left" ><em>Update Meal Choices for Holiday Gala</em></h3><br>';
                 echo '<h3 class="heading-left" ><em>'.$event->eventname.'  '.$event->eventdate.'</em></h3><br>';
                 echo '</div>';
 
@@ -256,7 +256,7 @@ if (isset($_POST['archiveEvent'])) {
                     echo '</div> '; 
                     echo '<div class="form-left content-left">';
                     echo '<form method="POST" action="addMealChoices.php">';
-                    echo '<h3 class="heading-left" ><em>Add Meal Choices for Dinner Dance</em></h3>';
+                    echo '<h3 class="heading-left" ><em>Add Meal Choices for Holiday Gala</em></h3>';
                     echo '<h3 class="heading-left" ><em>'.$event->eventname.'  '.$event->eventdate.'</em></h3>';
                     echo '<table>';
                     echo '<tr>';
@@ -342,7 +342,7 @@ if (isset($_POST['archiveEvent'])) {
                     echo '</form>';
                     echo '</div> ';  
             } else {
-                echo '<h1> Event Selected Not a Dinner Dance event</h1><br>';
+                echo '<h1> Event Selected Not a Holiday Gala event</h1><br>';
             }
 
         }
@@ -358,7 +358,7 @@ if (isset($_POST['archiveEvent'])) {
         echo '<br><select name = "eventtype" value="'.$event->eventtype.'">'; 
         echo '<option value = "Dine and Dance">Dine and Dance</option>';
         echo '<option value = "Novice Practice Dance">Novice Practice Dance</option>';
-        echo '<option value = "Dinner Dance">Dinner Dance</option>';
+        echo '<option value = "Holiday Gala">Holiday Gala</option>';
         echo '<option value = "TGIF">TGIF</option>';
         echo '<option value = "Meeting">Meeting</option>';
         echo '<option value = "Social">Social</option>';
@@ -398,7 +398,7 @@ if (isset($_POST['archiveEvent'])) {
             echo '<br><select name = "eventtype">';
             echo '<option value = "Dine and Dance">Dine and Dance</option>'; 
             echo '<option value = "Novice Practice Dance">Novice Practice Dance</option>'; 
-            echo '<option value = "Dinner Dance">Dinner Dance </option>';
+            echo '<option value = "Holiday Gala">Holiday Gala </option>';
             echo '<option value = "TGIF">TGIF</option>';  
             echo '<option value = "Meeting">Meeting</option>';
             echo '</select><br>';

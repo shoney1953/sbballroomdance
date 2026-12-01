@@ -79,7 +79,7 @@ foreach ($upcomingEvents as $event) {
             break;
             }
      switch ($event['eventtype']) {
-        case "Dinner Dance":
+        case "Holiday Gala":
            include_once 'processEventMemDinnerDance.php';
             
         break;

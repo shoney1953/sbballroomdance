@@ -254,7 +254,7 @@ if (!isset($_POST['submitEventReg'])) {
                            $emailBody .= "You may optionally choose to pay online. Simply go to your profile and click the pay button.<br>";
                     
                     break;
-                    case "Dinner Dance":
+                    case "Holiday Gala":
 
                        
                             if ($meal1 !== '') {
