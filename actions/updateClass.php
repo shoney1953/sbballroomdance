@@ -55,7 +55,8 @@ $database = new Database();
 $db = $database->connect();
 $class = new DanceClass($db);
 $allClasses = $_SESSION['allClasses'];
-
+$testPostID = 0;
+$testClassId = 0;
 if (isset($_POST['submitUpdate'])) {
    foreach ($allClasses as $ca) {
      
@@ -80,7 +81,19 @@ if (isset($_POST['submitUpdate'])) {
        $cldate8ID = "cldate8".$ca['id'];
        $cldate9ID = "cldate9".$ca['id'];
     if (isset($_POST["$clidID"])) {
-     if ($ca['id'] === $_POST["$clidID"]) {
+        if (is_string($ca['id'])) {
+            $testClassId = (int)($ca['id']);
+        } else {
+            $testClassId = $ca['id'];
+        }
+        if (is_string($_POST["$clidID"])) {
+            $testPostID = (int)($_POST["$clidID"]);
+        } else {
+            $testPostID = $_POST["$clidID"];
+        }
+      
+     if ($testClassId === $testPostID) {
+    
         $class->id = $_POST["$clidID"];
    
         $class->classname = $_POST["$clnamID"];

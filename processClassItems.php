@@ -68,9 +68,12 @@ if ($reportClass) {
     echo "<h4 class='form-title'>Updating Selected Classes</h4>";
    
     foreach ($allClasses as $class) {
-   
+    
       $upChk = "up".$class['id'];
+     
+    
       if (isset($_POST["$upChk"])) {
+         
        $clSelectChk = "clselect".$class['id'];
        $clnamID = "clnam".$class['id'];
        $cllevelID = "cllevel".$class['id'];
