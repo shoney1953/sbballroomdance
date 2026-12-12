@@ -151,14 +151,22 @@
        function displayMeals2X(regid) {
         
         var attenddinner = 'dddin'+regid;
+        console.log(attenddinner);
         var formcontainer =  "fcu2"+regid;
+   
+
+
+const updateEvent = document.getElementById('updateEvent');
+
+// Option A: Using form.elements (returns "" if none checked)
+const attdin = updateEvent.elements[attenddinner].value;
 
         // Select the element
-        if (document.getElementById(attenddinner).checked) {
+        if (attdin === 'YES') {
         var element1 = document.getElementById(formcontainer);
         element1.classList.remove('hidden');
         }
-        else {
+        if (attdin === 'NO') {
           
             var element1 = document.getElementById(formcontainer);
             element1.classList.add('hidden');

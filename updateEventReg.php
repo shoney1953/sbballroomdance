@@ -2,7 +2,7 @@
 
      if ($updateReg) {
 
-            echo '<form method="POST" action="updateEventReg.php">';
+            echo '<form method="POST" id="updateEvent" action="updateEventReg.php">';
             foreach ($upcomingEvents as $event) {
                 $eventNum = (int)substr($urChk,2);
                 if ($event['id'] == $eventNum) {
@@ -136,11 +136,24 @@
                 echo '<div class="form-item">';
                 echo '<h4 class="form-item-title">Attend Meal?</h4>';
                 // echo "<input type='number'  title='Enter 1 for Attend dinner' id='".$dddinID."' name='".$dddinID."' min='0' max='1' value='".$ad."'>";
-                if ($reg['ddattenddinner']) {
-                echo "<input type='checkbox' id='".$dddinID."' checked>";
+                // if ($reg['ddattenddinner']) {
+                // echo "<input type='checkbox' id='".$dddinID."' checked>";
+                //   } else {
+                //         echo "<input type='checkbox' id='".$dddinID."' name='".$dddinID."' >";
+                //   }
+                   if ($reg['ddattenddinner'] === 1) {
+                 
+                    echo "<input type='radio' id='YES' name='".$dddinID."' value='YES' checked >";
+                    echo '<label for="YES">YES </label>';
+                    echo "<input type='radio' id='NO'  name='".$dddinID."' value='NO'         >";
+                    echo '<label for="NO" >NO</label>';
                   } else {
-                        echo "<input type='checkbox' id='".$dddinID."' name='".$dddinID."' >";
-                  }
+     
+                    echo "<input type='radio' id='YES' name='".$dddinID."' value='YES'  >";
+                    echo '<label for="YES">YES </label>';
+                    echo "<input type='radio' id='NO' value='NO' name='".$dddinID."' checked >";
+                    echo '<label for="NO" >NO</label>';
+                    }
        
                 echo '</div>'; // end of form item
                 $ch = 0;
@@ -219,14 +232,24 @@
           
                 echo '<div class="form-item">';
                 echo '<h4 class="form-item-title">Attend Dinner?</h4>';
-          
-                  if ($reg['ddattenddinner']) {
-                echo "<input type='checkbox' id='".$dddinID."' checked onclick='displayMeals2X(".$reg['id'].")' >";
-                  } else {
-                        echo "<input type='checkbox' id='".$dddinID."' name='".$dddinID."'onclick='displayMeals2X(".$reg['id'].")' >";
-                  }
-       
+                if ($reg['ddattenddinner'] === NULL) {
+                    $reg['ddattenddinner'] = 0;
+                }
                 
+       
+                 if ($reg['ddattenddinner'] === 1) {
+                 
+                    echo "<input type='radio' id='YES' name='".$dddinID."' value='YES' checked  onclick='displayMeals2X(".$reg['id'].")'>";
+                    echo '<label for="YES">YES </label>';
+                    echo "<input type='radio' id='NO'  name='".$dddinID."' value='NO'          onclick='displayMeals2X(".$reg['id'].")' >";
+                    echo '<label for="NO" >NO</label>';
+                  } else {
+     
+                    echo "<input type='radio' id='YES' name='".$dddinID."' value='YES'       onclick='displayMeals2X(".$reg['id'].")'>";
+                    echo '<label for="YES">YES </label>';
+                    echo "<input type='radio' id='NO' value='NO' name='".$dddinID."' checked onclick='displayMeals2X(".$reg['id'].")'>";
+                    echo '<label for="NO" >NO</label>';
+                    }
                 echo '</div>'; 
        
 
@@ -324,33 +347,41 @@
             echo '<div class="form-item">';
             echo '<h4 class="form-item-title">Paid?</h4>';
             // echo "<input type='number' title='Enter 1 to indicate Paid' name='".$paidID."'. min='0' max='1' value='".$reg['paid']."'>";
+
     
             if ($reg['paid'] === 1) {
-            echo "<input type='checkbox'  name='".$paidID."'.  value='".$reg['paid']."' checked>";
+            echo "<input type='radio' id='yes' name='".$paidID."'.  value='YES' checked>";
+            echo '<label for="yes">YES </label>';
+              echo "<input type='radio'  id='no' name='".$paidID."'.  value='NO' >";
+              echo '<label for="no">NO</label><br>';
         } else {
-             echo "<input type='checkbox'  name='".$paidID."'.  value='".$reg['paid']."'>";
+              echo "<input type='radio'  name='".$paidID."'.  value='YES' ";
+             echo '<label for="yes">YES </label>';
+              echo "<input type='radio'  name='".$paidID."'.  value='NO' checked >";
+              echo '<label for="no">NO</label>';
         }
             echo '</div>'; // end of form item
             echo '<div class="form-item">';
             echo '<h4 class="form-item-title">DWOP?</h4>';
+      
             if ($reg['dwop'] === NULL)  {
                 $reg['dwop'] = 2;
             }
             // echo "<input type='number' title='Enter 1 to DWOP, 2 for UNKNOWN, 0 for Couple' name='".$dwopID."'. min='0' max='2' value='".$reg['dwop']."'>";
             echo " <select name='".$dwopID."'>";
-            if ($reg['dwop'] === '0') {
+            if ($reg['dwop'] === 0) {
              echo '<option value = "0" selected>Part of a Couple</option>';
              echo '<option value = "1">Single Attendee</option>';
               echo '<option value = "2">Status Unknown</option>';
             }
-             if ($reg['dwop'] === '1') {
+             if ($reg['dwop'] === 1) {
                 
              echo '<option value = "1" selected>Single Attendee</option>';
              echo '<option value = "0" >Part of a Couple</option>';
               echo '<option value = "2">Status Unknown</option>';
                 
             }
-             if ($reg['dwop'] === '2') {
+             if ($reg['dwop'] === 2) {
                     echo '<option value = "2" selected>Status Unknown</option>';
                    echo '<option value = "1" >Single Attendee</option>';
              echo '<option value = "0" >Part of a Couple</option>';

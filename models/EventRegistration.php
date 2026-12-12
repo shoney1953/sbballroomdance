@@ -989,8 +989,11 @@ public function readLike($eventid, $search) {
           $this->email = htmlspecialchars(strip_tags($this->email));
           $this->message = htmlspecialchars(strip_tags($this->message));
           // $this->mealchoice = htmlspecialchars(strip_tags($this->mealchoice));
-          $this->dietaryrestriction = 
-             htmlspecialchars(strip_tags($this->dietaryrestriction));
+          if ($this->dietaryrestriction !== NULL) {
+            $this->dietaryrestriction = 
+                  htmlspecialchars(strip_tags($this->dietaryrestriction));
+          }
+    
 
 
           // Bind data

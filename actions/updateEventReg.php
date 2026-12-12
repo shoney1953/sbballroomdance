@@ -113,7 +113,7 @@ $replyTopic = "SBDC Event Registration Update ";
         $vegID = "veg".$reg['id'];
  
         if (isset($_POST["$updID"])) {
-   
+        
             $eventRegBefore->id = $reg['id'];
             $eventRegBefore->read_single();
         
@@ -124,11 +124,14 @@ $replyTopic = "SBDC Event Registration Update ";
             $eventReg->email = $_POST["$emailID"];
             $eventReg->userid = $_POST["$useridID"];
             $eventReg->modifiedby = $_SESSION['username'];
-            if (isset($_POST["$paidID"])) {
-
+            if (isset($_POST["$paidID"]) ) {
+              if ($_POST["$paidID"]=== 'YES') {
                 $eventReg->paid = 1;
-            } else {
+              }
+              if ($_POST["$paidID"]=== 'NO') {
                 $eventReg->paid = 0;
+              }
+                
             }
             if (isset($_POST["$dwopID"])) {
       
@@ -137,15 +140,17 @@ $replyTopic = "SBDC Event Registration Update ";
                 $eventReg->dwop = $reg['dwop'];
             }
             $eventReg->message = $_POST["$messID"];
-          
+
             if (isset($_POST["$dddinID"])) {
-          
-               $eventReg->ddattenddinner = 1;
+              if ($_POST["$dddinID"] === 'YES') {
+                 $eventReg->ddattenddinner = 1;
+              }
+             if ($_POST["$dddinID"] === 'NO') {
+                 $eventReg->ddattenddinner = 0;
+              }
+               
             }
-            // } else {
-                   
-            //     $eventReg->ddattenddinner = 0;
-            // }
+            
             
             if (isset($_POST["$chID"])) {
                 $eventReg->cornhole = $_POST["$chID"];
@@ -238,6 +243,7 @@ $replyTopic = "SBDC Event Registration Update ";
                if ($eventReg->ddattenddinner === '0') {
                 $eventReg->mealchoice = 0;
                }
+
             $eventReg->update();
     } 
  
@@ -292,10 +298,8 @@ $emailBody .= "<br>Meal Choice: ".$eventReg->mealchoice;
                         $toCC5
                     );
          
-                } else {
-                    echo 'Registrant Email 1 is empty or Invalid. Please enter valid email.';
-                }       
-            }
+                } 
+     }
     $redirect = "Location: ".$_SESSION['adminurl']."#events";
     header($redirect);
     exit;
